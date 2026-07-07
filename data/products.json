@@ -1,0 +1,192 @@
+[
+  {
+    "id": "p1",
+    "nombre": "Terrario Exo Terra 60x45x45 cm",
+    "descripcion": "Terrario de vidrio con ventilación frontal y trasera, ideal para reptiles tropicales",
+    "precio": 149.99,
+    "stock": 12,
+    "marca": "Exo Terra",
+    "imagen": "terrario-exo-60.jpg",
+    "categoriaId": "c1"
+  },
+  {
+    "id": "p2",
+    "nombre": "Terrario Repti Zoo 90x45x45 cm",
+    "descripcion": "Terrario de vidrio con puertas frontales abatibles",
+    "precio": 189.99,
+    "stock": 8,
+    "marca": "Repti Zoo",
+    "imagen": "terrario-repti-90.jpg",
+    "categoriaId": "c1"
+  },
+  {
+    "id": "p3",
+    "nombre": "Lámpara de calor 100W",
+    "descripcion": "Bombilla infrarroja para zonas de asoleamiento",
+    "precio": 12.99,
+    "stock": 45,
+    "marca": "Zoo Med",
+    "imagen": "lampara-calor-100w.jpg",
+    "categoriaId": "c2"
+  },
+  {
+    "id": "p4",
+    "nombre": "Manta térmica 30W",
+    "descripcion": "Calefactor bajo el terrario para calor constante",
+    "precio": 24.99,
+    "stock": 30,
+    "marca": "Exo Terra",
+    "imagen": "manta-termica-30w.jpg",
+    "categoriaId": "c2"
+  },
+  {
+    "id": "p5",
+    "nombre": "Piedra calefactora 25W",
+    "descripcion": "Piedra artificial con calefactor interno para reptiles",
+    "precio": 29.99,
+    "stock": 18,
+    "marca": "Lucky Reptile",
+    "imagen": "piedra-calefactora.jpg",
+    "categoriaId": "c2"
+  },
+  {
+    "id": "p6",
+    "nombre": "Tubo UVB 5.0 24W",
+    "descripcion": "Iluminación UVB para reptiles que requieren radiación moderada",
+    "precio": 34.99,
+    "stock": 22,
+    "marca": "Zoo Med",
+    "imagen": "tubo-uvb-5.jpg",
+    "categoriaId": "c3"
+  },
+  {
+    "id": "p7",
+    "nombre": "Lámpara LED Day 12W",
+    "descripcion": "Iluminación LED diurna para resaltar colores naturales",
+    "precio": 19.99,
+    "stock": 35,
+    "marca": "Exo Terra",
+    "imagen": "lampara-led-day.jpg",
+    "categoriaId": "c3"
+  },
+  {
+    "id": "p8",
+    "nombre": "Sustrato de fibra de coco 10L",
+    "descripcion": "Sustrato natural que retiene humedad, ideal para reptiles tropicales",
+    "precio": 9.99,
+    "stock": 50,
+    "marca": "Eco Earth",
+    "imagen": "fibra-coco.jpg",
+    "categoriaId": "c4"
+  },
+  {
+    "id": "p9",
+    "nombre": "Arena de calcio fina 5kg",
+    "descripcion": "Sustrato digerible rico en calcio para reptiles del desierto",
+    "precio": 14.99,
+    "stock": 25,
+    "marca": "Nature's Ocean",
+    "imagen": "arena-calcio.jpg",
+    "categoriaId": "c4"
+  },
+  {
+    "id": "p10",
+    "nombre": "Corteza de pino 15L",
+    "descripcion": "Sustrato de corteza natural para terrarios de alta humedad",
+    "precio": 12.99,
+    "stock": 20,
+    "marca": "Fluker's",
+    "imagen": "corteza-pino.jpg",
+    "categoriaId": "c4"
+  },
+  {
+    "id": "p11",
+    "nombre": "Grillos vivos 50 unidades",
+    "descripcion": "Grillos tamaño mediano para alimentación de reptiles insectívoros",
+    "precio": 5.99,
+    "stock": 100,
+    "marca": "Timberline",
+    "imagen": "grillos-vivos.jpg",
+    "categoriaId": "c5"
+  },
+  {
+    "id": "p12",
+    "nombre": "Comida granulada herbívoros 500g",
+    "descripcion": "Alimento balanceado para iguanas, tortugas y lagartos herbívoros",
+    "precio": 16.99,
+    "stock": 15,
+    "marca": "Zoo Med",
+    "imagen": "comida-herbivoros.jpg",
+    "categoriaId": "c5"
+  },
+  {
+    "id": "p13",
+    "nombre": "Gusanos de la harina 100uds",
+    "descripcion": "Larvas deshidratadas ricas en proteína",
+    "precio": 7.99,
+    "stock": 60,
+    "marca": "Fluker's",
+    "imagen": "gusanos-harina.jpg",
+    "categoriaId": "c5"
+  },
+  {
+    "id": "p14",
+    "nombre": "Cueva de resina para reptiles",
+    "descripcion": "Escondite naturalista de resina no tóxica",
+    "precio": 22.99,
+    "stock": 14,
+    "marca": "Exo Terra",
+    "imagen": "cueva-resina.jpg",
+    "categoriaId": "c6"
+  },
+  {
+    "id": "p15",
+    "nombre": "Fondo 3D de roca 60x45 cm",
+    "descripcion": "Panel de fondo tridimensional con textura de roca natural",
+    "precio": 44.99,
+    "stock": 10,
+    "marca": "Repti Zoo",
+    "imagen": "fondo-3d.jpg",
+    "categoriaId": "c6"
+  },
+  {
+    "id": "p16",
+    "nombre": "Planta artificial tropical grande",
+    "descripcion": "Planta de plástico realista para decoración de terrarios",
+    "precio": 11.99,
+    "stock": 40,
+    "marca": "Exo Terra",
+    "imagen": "planta-artificial.jpg",
+    "categoriaId": "c6"
+  },
+  {
+    "id": "p17",
+    "nombre": "Termómetro digital con higrómetro",
+    "descripcion": "Sensor digital de temperatura y humedad con display LCD",
+    "precio": 15.99,
+    "stock": 28,
+    "marca": "Zoo Med",
+    "imagen": "termometro-digital.jpg",
+    "categoriaId": "c7"
+  },
+  {
+    "id": "p18",
+    "nombre": "Pulverizador manual 500ml",
+    "descripcion": "Rociador para mantener la humedad en el terrario",
+    "precio": 8.99,
+    "stock": 33,
+    "marca": "Exo Terra",
+    "imagen": "pulverizador.jpg",
+    "categoriaId": "c7"
+  },
+  {
+    "id": "p19",
+    "nombre": "Vitamina D3 + Calcio en polvo 60g",
+    "descripcion": "Suplemento en polvo para espolvorear sobre los insectos",
+    "precio": 13.99,
+    "stock": 42,
+    "marca": "Repashy",
+    "imagen": "vitamina-d3.jpg",
+    "categoriaId": "c7"
+  }
+]

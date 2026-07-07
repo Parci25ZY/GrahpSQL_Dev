@@ -1,0 +1,44 @@
+[
+  {
+    "id": "c1",
+    "nombre": "Terrarios",
+    "descripcion": "Hábitats y contenedores para reptiles de todos los tamaños",
+    "icono": "🏠"
+  },
+  {
+    "id": "c2",
+    "nombre": "Calefacción",
+    "descripcion": "Lámparas, mantas térmicas y piedras calefactoras",
+    "icono": "🔥"
+  },
+  {
+    "id": "c3",
+    "nombre": "Iluminación",
+    "descripcion": "Lámparas UVB, UVA y LED para simular luz natural",
+    "icono": "💡"
+  },
+  {
+    "id": "c4",
+    "nombre": "Sustratos",
+    "descripcion": "Suelos y camas para terrarios",
+    "icono": "🌱"
+  },
+  {
+    "id": "c5",
+    "nombre": "Alimentación",
+    "descripcion": "Comida viva, granulada y suplementos nutricionales",
+    "icono": "🍽️"
+  },
+  {
+    "id": "c6",
+    "nombre": "Decoración",
+    "descripcion": "Cuevas, troncos, plantas artificiales y fondos",
+    "icono": "🎨"
+  },
+  {
+    "id": "c7",
+    "nombre": "Salud e Higiene",
+    "descripcion": "Termómetros, higrómetros, pulverizadores y vitaminas",
+    "icono": "🩺"
+  }
+]
